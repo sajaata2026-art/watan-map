@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "app.netlify.wattan_app_ps.twa",
-        "sha256_cert_fingerprints": ["DC:B8:50:34:30:9A:70:98:A7:32:77:F3:CB:6C:45:BC:65:CF:A8:3C:5A:19:69:6B:87:03:27:87:78:FD:C8:91"]
-      }
-    }]
