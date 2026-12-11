@@ -1,0 +1,39 @@
+{
+  "id": "/",
+  "name": "وَطن",
+  "short_name": "وَطن",
+  "description": "دليل الأماكن والخدمات في قطاع غزة",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": [
+    "navigation",
+    "maps",
+    "utilities"
+  ],
+  "background_color": "#04121f",
+  "theme_color": "#04121f",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
